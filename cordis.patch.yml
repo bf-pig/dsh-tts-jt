@@ -1,0 +1,11 @@
+# ds-tts-jt bundle patch —— 向装配树插入一行双面插件：
+#
+#   Host 半（exports "."）：/api/ds-tts/* 路由 + tts_speak/tts_voices/tts_status 工具
+#   Client 半（exports "./client"）：助手消息朗读/导出/重新生成按钮、输入框朗读入口、
+#   播放条/弹窗（shell.overlay）与「设置 → 通用」里的语音朗读设置行。
+#
+# HTTP 路由与数据目录沿用 ds-tts 的路径（/api/ds-tts、$DSH_HOME/ds-tts），
+# 这样 qq-bridge 的 dstts 提供方和已有的浏览器登录态/音频缓存可以继续使用。
+- insert:
+    - id: ds-tts-jt
+      name: ds-tts-jt

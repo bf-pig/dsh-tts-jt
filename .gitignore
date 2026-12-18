@@ -1,0 +1,9 @@
+# dependencies (installed locally by the plugin's build/dev scripts)
+node_modules/
+
+# build/tooling leftovers
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db

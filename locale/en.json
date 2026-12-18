@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DS TTS JT",
+    "description": "Read assistant replies aloud with DeepSeek's official voices (mira, echo, stella, tide), synthesize arbitrary text to audio, and expose tts_speak / tts_voices / tts_status tools plus /api/ds-tts HTTP routes. Entry points: speaker/export/regenerate buttons under assistant messages, the composer-left speaker icon (hover: “朗读任意文字”; click opens the read-aloud panel), and Settings → General. The text to read is first sent to a dedicated chat.deepseek.com session and then synthesized with DeepSeek's official TTS; sign in to chat.deepseek.com in the dedicated browser (profile ~/.dsh/ds-tts/browser, CDP port 9222). Synthesis fails when the DeepSeek web session is rate-limited or unresponsive. Reuses the ds-tts data directory and audio cache; compatible with DSH 0.3.0-rc.2."
+  }
+}

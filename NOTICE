@@ -1,0 +1,10 @@
+ds-tts-jt is a modified fork of ds-tts (https://github.com/liceses/dsh-ds-tts), distributed under the BSD-3-Clause license.
+
+Modifications for ds-tts-jt:
+- Renamed the package and plugin row to ds-tts-jt; moved client slot ids to ds-tts-jt-*.
+- Declared compatibility with DSH 0.3.0-rc.2 (engines.dsh ^0.3.0-rc.2).
+- Removed the client's runtime dependency on @deepseek-ai/dsh-client-ui-primitives and replaced its icons with inline SVG.
+- Added plugin metadata, locale files, icon, and this notice.
+
+The HTTP API path (/api/ds-tts/*) and the on-disk data directory (~/.dsh/ds-tts) are intentionally kept
+from the upstream plugin for compatibility with existing qq-bridge voice configuration and cached audio.

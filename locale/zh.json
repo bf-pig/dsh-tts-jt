@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DS TTS JT",
+    "description": "用 DeepSeek 官方朗读音色（mira 贝壳 / echo 白浪 / stella 海星 / tide 暗潮）朗读助手回复、把任意文字合成为音频，并提供 tts_speak / tts_voices / tts_status 工具与 /api/ds-tts HTTP 接口。入口：助手消息下的喇叭/导出/重新生成按钮、输入框左侧的喇叭图标（悬停显示“朗读任意文字”，点击打开朗读面板）、设置 → 通用里的语音朗读设置。待朗读文本会先发送到 chat.deepseek.com 的专用会话，再调用官方 TTS；需要在专用浏览器（目录 ~/.dsh/ds-tts/browser，CDP 端口 9222）中登录 chat.deepseek.com，网页版限流或无响应时合成就绪会失败。数据目录与音频缓存沿用 ds-tts。适用于 DSH 0.3.0-rc.2。"
+  }
+}
